@@ -1,1 +1,0 @@
-![](Blackjack-16/BJblankstate.jpg)
